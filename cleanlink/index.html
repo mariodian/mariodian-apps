@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CleanLink: Strip tracking junk from links on iPhone, iPad, and Mac</title>
+    <meta
+      name="description"
+      content="CleanLink (Copy & Clean URL) is a free, open-source Apple Shortcut that removes tracking parameters from links on iOS, iPadOS, and macOS while keeping what matters."
+    />
+    <meta name="theme-color" content="#06090f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CleanLink: Clean links, zero trackers" />
+    <meta
+      property="og:description"
+      content="Apple Shortcut that strips tracking parameters from links on iPhone, iPad, and Mac—while keeping timestamps and functional URLs intact."
+    />
+    <meta property="og:image" content="assets/icon-256.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CleanLink" />
+    <meta
+      name="twitter:description"
+      content="Strip tracking junk from links on iPhone, iPad, and Mac with one Apple Shortcut."
+    />
+    <link rel="icon" type="image/png" href="assets/icon-256.png" />
+    <link rel="apple-touch-icon" href="assets/icon-256.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="arctic-bg" aria-hidden="true"></div>
+    <div class="arctic-grid" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <img class="brand-mark" src="assets/icon-256.png" width="34" height="34" alt="" />
+          CleanLink
+        </a>
+
+        <ul class="nav-links" id="mobile-nav">
+          <li><a href="#try">Try it</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#sites">Supported sites</a></li>
+          <li><a href="#install">Install</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a
+            class="btn btn-primary btn-sm"
+            href="https://github.com/mariodian/cleanlink/releases/latest/download/Copy-Clean-URL.shortcut"
+          >
+            Download Shortcut
+          </a>
+          <a
+            class="btn btn-ghost btn-sm"
+            href="https://github.com/mariodian/cleanlink"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+              />
+            </svg>
+            GitHub
+          </a>
+        </div>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-layout">
+            <div class="hero-copy">
+              <div class="hero-badge reveal">
+                <span class="hero-badge-dot" aria-hidden="true"></span>
+                iOS · iPadOS · macOS · Apple Shortcuts
+              </div>
+
+              <h1 class="reveal reveal-delay-1">
+                Clean links,<br />
+                <span class="gradient">zero trackers</span>
+              </h1>
+
+              <p class="hero-lead reveal reveal-delay-2">
+                <strong>CleanLink</strong> (installed as <em>Copy &amp; Clean URL</em>) strips
+                tracking junk from links on iPhone, iPad, and Mac. Share or copy a URL and get a
+                clean link on your clipboard—without breaking what matters.
+              </p>
+
+              <div class="hero-actions reveal reveal-delay-3">
+                <a
+                  class="btn btn-primary btn-lg"
+                  href="https://github.com/mariodian/cleanlink/releases/latest/download/Copy-Clean-URL.shortcut"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 3v12M8 11l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M4 19h16" stroke-linecap="round" />
+                  </svg>
+                  Download Shortcut
+                </a>
+                <a
+                  class="btn btn-ghost btn-lg"
+                  href="https://github.com/mariodian/cleanlink"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                    />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+
+              <div class="hero-meta reveal reveal-delay-3">
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  No extra app or account
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Auto-updating rules
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  MIT open source
+                </span>
+              </div>
+            </div>
+
+            <div class="hero-media reveal reveal-delay-2">
+              <div class="demo-frame">
+                <div class="demo-frame-inner">
+                  <video
+                    class="demo-video"
+                    data-demo-video
+                    src="assets/cleanlink-demo.mp4"
+                    poster="assets/demo-poster.jpg"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    aria-label="CleanLink iOS Share Sheet demo video"
+                  ></video>
+                  <button
+                    class="demo-toggle"
+                    type="button"
+                    data-demo-toggle
+                    aria-label="Pause demo video"
+                    aria-pressed="false"
+                  >
+                    Pause
+                  </button>
+                </div>
+              </div>
+              <p class="demo-caption">Share any link → tap Copy &amp; Clean URL → paste clean.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Before / After -->
+      <section id="try">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">See what gets stripped</span>
+            <h2>Clean URLs, timestamps intact</h2>
+            <p>
+              Pick an example or paste any link below. Trackers are removed; useful parameters like
+              YouTube timestamps stay put.
+            </p>
+          </div>
+
+          <div class="cleaner-card reveal">
+            <div class="preset-tabs" role="group" aria-label="Example URLs">
+              <button
+                type="button"
+                class="preset-btn active"
+                aria-pressed="true"
+                data-preset-url="https://youtu.be/dQw4w9WgXcQ?si=abc123XYZ&t=42"
+              >
+                YouTube
+              </button>
+              <button
+                type="button"
+                class="preset-btn"
+                aria-pressed="false"
+                data-preset-url="https://x.com/mariodian/status/1234567890?s=20&t=abcXYZ"
+              >
+                X
+              </button>
+              <button
+                type="button"
+                class="preset-btn"
+                aria-pressed="false"
+                data-preset-url="https://www.instagram.com/p/ABC123/?igsh=MzRlODBiNWFlZA=="
+              >
+                Instagram
+              </button>
+              <button
+                type="button"
+                class="preset-btn"
+                aria-pressed="false"
+                data-preset-url="https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT?si=8f9a0b1c2d3e"
+              >
+                Spotify
+              </button>
+              <button
+                type="button"
+                class="preset-btn"
+                aria-pressed="false"
+                data-preset-url="https://example.com/article?utm_source=newsletter&utm_medium=email&fbclid=IwAR3xyz&page=2"
+              >
+                UTM &amp; Ads
+              </button>
+            </div>
+
+            <div class="cleaner-input-row">
+              <input
+                class="cleaner-input"
+                type="url"
+                data-cleaner-input
+                value="https://youtu.be/dQw4w9WgXcQ?si=abc123XYZ&t=42"
+                placeholder="Paste any URL to test..."
+                aria-label="URL to clean"
+              />
+            </div>
+
+            <div class="diff-grid">
+              <div class="diff-box">
+                <div class="diff-label-row">
+                  <span class="diff-label">Before</span>
+                  <span class="diff-badge" data-cleaner-badge>Removed 1 tracker</span>
+                </div>
+                <div class="diff-url" data-cleaner-before></div>
+              </div>
+
+              <div class="diff-box diff-box--after">
+                <div class="diff-label-row">
+                  <span class="diff-label">After</span>
+                  <button
+                    type="button"
+                    class="copy-mini"
+                    data-cleaner-copy
+                    data-copy=""
+                  >
+                    Copy clean URL
+                  </button>
+                </div>
+                <div class="diff-url" data-cleaner-after></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Why CleanLink</span>
+            <h2>Built for how you actually share links</h2>
+            <p>Native to Apple Shortcuts, fast on every device, and easy to inspect.</p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" stroke-linecap="round" />
+                  <polyline points="16 6 12 2 8 6" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="12" y1="2" x2="12" y2="15" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Everywhere you copy links</h3>
+              <p>
+                Run it from the iOS or macOS Share Sheet, your clipboard, Spotlight, macOS Services,
+                or a global keyboard shortcut.
+              </p>
+            </article>
+
+            <article class="feature-card reveal reveal-delay-1">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Global tracker stripping</h3>
+              <p>
+                Automatically removes cross-site trackers like <code>utm_*</code>,
+                <code>fbclid</code>, <code>gclid</code>, <code>msclkid</code>, HubSpot, Matomo, and
+                Mailchimp from any URL.
+              </p>
+            </article>
+
+            <article class="feature-card reveal reveal-delay-2">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Keeps what matters</h3>
+              <p>
+                Strips only known tracking parameters. Paths, YouTube timestamps, pagination, and
+                functional query strings stay untouched.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="23 4 23 10 17 10" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Auto-updating rules</h3>
+              <p>
+                Caches <code>rules.txt</code> locally in iCloud Drive and refreshes once every 24
+                hours. New site rules arrive without reinstalling.
+              </p>
+            </article>
+
+            <article class="feature-card reveal reveal-delay-1">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Native &amp; lightweight</h3>
+              <p>
+                Runs directly in Apple Shortcuts on iPhone, iPad, and Mac. No background daemon, no
+                App Store subscription, no account.
+              </p>
+            </article>
+
+            <article class="feature-card reveal reveal-delay-2">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6" stroke-linecap="round" stroke-linejoin="round" />
+                  <polyline points="8 6 2 12 8 18" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Open &amp; extensible</h3>
+              <p>
+                Written in Cherri with a readable plain-text rules file. Inspect every action or
+                open a PR to add a new site.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section id="how-it-works">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">How it works</span>
+            <h2>Three seconds to set up</h2>
+            <p>Install once, sync across your Apple devices via iCloud, and forget about it.</p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card reveal">
+              <span class="step-num">1</span>
+              <h3>Add the Shortcut</h3>
+              <p>
+                Download <strong>Copy-Clean-URL.shortcut</strong> on your iPhone, iPad, or Mac and
+                tap <strong>Add Shortcut</strong>.
+              </p>
+            </article>
+
+            <article class="step-card reveal reveal-delay-1">
+              <span class="step-num">2</span>
+              <h3>Share or copy a link</h3>
+              <p>
+                Tap <strong>Share → Copy &amp; Clean URL</strong> in any app, or copy a link and
+                trigger it from Spotlight, Services, or a hotkey.
+              </p>
+            </article>
+
+            <article class="step-card reveal reveal-delay-2">
+              <span class="step-num">3</span>
+              <h3>Paste clean</h3>
+              <p>
+                Your clipboard holds the cleaned URL immediately—short, readable, and free of
+                account-linked tracking tokens.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Supported Sites -->
+      <section id="sites">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Coverage</span>
+            <h2>Global rules plus 35+ popular domains</h2>
+            <p>
+              Every URL gets global tracker cleanup automatically, plus tailored rules for social,
+              video, news, and shopping sites.
+            </p>
+          </div>
+
+          <div class="sites-groups">
+            <div class="site-group reveal">
+              <h3>Global trackers (every URL)</h3>
+              <div class="chip-row">
+                <span class="chip chip--mono">utm_*</span>
+                <span class="chip chip--mono">mtm_*</span>
+                <span class="chip chip--mono">fbclid</span>
+                <span class="chip chip--mono">gclid</span>
+                <span class="chip chip--mono">msclkid</span>
+                <span class="chip chip--mono">twclid</span>
+                <span class="chip chip--mono">ttclid</span>
+                <span class="chip chip--mono">mc_cid</span>
+                <span class="chip chip--mono">_hsenc</span>
+                <span class="chip chip--mono">_gl</span>
+              </div>
+            </div>
+
+            <div class="site-group reveal reveal-delay-1">
+              <h3>Social media</h3>
+              <div class="chip-row">
+                <span class="chip">X / Twitter</span>
+                <span class="chip">Instagram</span>
+                <span class="chip">Threads</span>
+                <span class="chip">Facebook</span>
+                <span class="chip">TikTok</span>
+                <span class="chip">Reddit</span>
+                <span class="chip">LinkedIn</span>
+                <span class="chip">Pinterest</span>
+              </div>
+            </div>
+
+            <div class="site-group reveal">
+              <h3>Video, audio &amp; entertainment</h3>
+              <div class="chip-row">
+                <span class="chip">YouTube</span>
+                <span class="chip">Spotify</span>
+                <span class="chip">SoundCloud</span>
+                <span class="chip">Apple Music</span>
+                <span class="chip">Apple Podcasts</span>
+                <span class="chip">IMDb</span>
+                <span class="chip">Twitch</span>
+                <span class="chip">Steam</span>
+              </div>
+            </div>
+
+            <div class="site-group reveal reveal-delay-1">
+              <h3>News, reading &amp; shopping</h3>
+              <div class="chip-row">
+                <span class="chip">Substack</span>
+                <span class="chip">Medium</span>
+                <span class="chip">NYTimes</span>
+                <span class="chip">BBC</span>
+                <span class="chip">The Guardian</span>
+                <span class="chip">Bloomberg</span>
+                <span class="chip">Amazon</span>
+                <span class="chip">eBay</span>
+                <span class="chip">Etsy</span>
+                <span class="chip">Airbnb</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="sites-note reveal">
+            See the full live list in
+            <a
+              href="https://github.com/mariodian/cleanlink/blob/main/rules.txt"
+              target="_blank"
+              rel="noopener noreferrer"
+              >rules.txt</a
+            >. Missing a site?
+            <a
+              href="https://github.com/mariodian/cleanlink/issues/new"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Request a rule on GitHub</a
+            >.
+          </p>
+        </div>
+      </section>
+
+      <!-- Install -->
+      <section id="install">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Install</span>
+            <h2>Get CleanLink for Apple Shortcuts</h2>
+            <p>Works on iOS, iPadOS, and macOS. Free and MIT licensed.</p>
+          </div>
+
+          <div class="install-grid">
+            <div class="install-card reveal">
+              <h3>Download the latest Shortcut</h3>
+              <ol class="install-steps">
+                <li>
+                  Download <strong>Copy-Clean-URL.shortcut</strong> from the latest GitHub release.
+                </li>
+                <li>Open the file on your iPhone, iPad, or Mac.</li>
+                <li>Tap or click <strong>Add Shortcut</strong> in Apple Shortcuts.</li>
+              </ol>
+
+              <div class="install-actions">
+                <a
+                  class="btn btn-primary btn-md"
+                  href="https://github.com/mariodian/cleanlink/releases/latest/download/Copy-Clean-URL.shortcut"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 3v12M8 11l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M4 19h16" stroke-linecap="round" />
+                  </svg>
+                  Download Shortcut
+                </a>
+                <a
+                  class="btn btn-ghost btn-md"
+                  href="https://github.com/mariodian/cleanlink/releases"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  All releases
+                </a>
+              </div>
+
+              <div class="shortcut-tip">
+                <strong>macOS tip:</strong> Assign a global keyboard shortcut like
+                <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>C</kbd> in Shortcuts → <em>Shortcut Details (ⓘ)</em>
+                → <em>Add Keyboard Shortcut</em> to clean any copied URL instantly.
+              </div>
+            </div>
+
+            <div class="install-card reveal reveal-delay-1">
+              <h3>First-run permissions</h3>
+              <p>On first run, Apple Shortcuts asks for three permissions—nothing else:</p>
+              <ul class="perm-list">
+                <li>
+                  <strong>raw.githubusercontent.com</strong>
+                  <span>Fetches <code>rules.txt</code> once every 24 hours when the cache expires.</span>
+                </li>
+                <li>
+                  <strong>iCloud Drive (Shortcuts/CopyCleanURL/)</strong>
+                  <span>Caches <code>rules.txt</code> locally so everyday runs need no network.</span>
+                </li>
+                <li>
+                  <strong>Clipboard</strong>
+                  <span>Reads a copied link (without Share Sheet input) and writes the cleaned URL.</span>
+                </li>
+              </ul>
+
+              <div class="code-block">
+                <button
+                  type="button"
+                  class="copy-mini code-copy"
+                  data-copy-target="#cherri-build"
+                >
+                  Copy
+                </button>
+                <pre id="cherri-build">brew install electrikmilk/cherri/cherri
+cherri copy-clean-url.cherri --share=anyone --output="./Copy-Clean-URL.shortcut"</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <img class="brand-mark" src="assets/icon-256.png" width="34" height="34" alt="" />
+              CleanLink
+            </a>
+            <p>
+              Strip tracking junk from links on iPhone, iPad, and Mac. Part of
+              <a href="../">Mario Dian Apps</a>.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#try">Try it</a></li>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#how-it-works">How it works</a></li>
+              <li><a href="#sites">Supported sites</a></li>
+              <li><a href="#install">Install</a></li>
+              <li>
+                <a href="https://github.com/mariodian/cleanlink" target="_blank" rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms of Service</a></li>
+              <li>
+                <a
+                  href="https://github.com/mariodian/cleanlink/blob/main/LICENSE"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >MIT License</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> Mario Dian.</span>
+          <span>
+            <a href="../">All apps</a> ·
+            <a href="https://x.com/mariodian" target="_blank" rel="noopener noreferrer">@mariodian</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

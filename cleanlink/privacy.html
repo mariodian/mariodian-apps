@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — CleanLink</title>
+    <meta
+      name="description"
+      content="CleanLink Privacy Policy: URLs are cleaned locally in Apple Shortcuts on your device. No analytics, no backend, no URL collection."
+    />
+    <meta name="theme-color" content="#06090f" />
+    <link rel="icon" type="image/png" href="assets/icon-256.png" />
+    <link rel="apple-touch-icon" href="assets/icon-256.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="arctic-bg" aria-hidden="true"></div>
+    <div class="arctic-grid" aria-hidden="true"></div>
+
+    <header class="site-header scrolled">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <img class="brand-mark" src="assets/icon-256.png" width="34" height="34" alt="" />
+          CleanLink
+        </a>
+        <ul class="nav-links" id="mobile-nav">
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#install">Install</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary btn-sm" href="index.html#install">Install</a>
+        </div>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container legal-hero">
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Effective date: December 30, 2026 · Last updated: December 30, 2026</p>
+      </div>
+
+      <article class="container legal-content">
+        <p>
+          This Privacy Policy explains how <strong>CleanLink</strong> (distributed as the
+          <strong>Copy &amp; Clean URL</strong> Apple Shortcut; “CleanLink,” “we,” “us,” or “our”)
+          handles information when you use the Shortcut on iOS, iPadOS, or macOS (the “Shortcut”)
+          and this website (the “Site”). URLs are cleaned locally on your device. CleanLink runs no
+          server or backend that receives your links.
+        </p>
+
+        <h2>1. Who we are</h2>
+        <p>
+          CleanLink is an open-source Apple Shortcut that strips tracking parameters from URLs on
+          iPhone, iPad, and Mac while keeping functional parts of the link intact.
+        </p>
+        <p>
+          Contact:
+          <a href="https://github.com/mariodian/cleanlink/issues" target="_blank" rel="noopener noreferrer"
+            >GitHub Issues</a
+          >
+          and
+          <a href="https://x.com/mariodian" target="_blank" rel="noopener noreferrer">@mariodian</a>
+          on X.
+        </p>
+
+        <h2>2. Summary</h2>
+        <ul>
+          <li>
+            Links you clean are processed <strong>locally on your device</strong> inside Apple
+            Shortcuts and are <strong>never sent</strong> to any server by CleanLink.
+          </li>
+          <li>
+            The Shortcut stores only a cached copy of <code>rules.txt</code> in your iCloud Drive
+            folder (<code>Shortcuts/CopyCleanURL/rules.txt</code>).
+          </li>
+          <li>
+            The only network request the Shortcut makes is downloading <code>rules.txt</code> from
+            <code>raw.githubusercontent.com</code> when the local cache is missing or older than 24
+            hours.
+          </li>
+          <li>
+            This Site is static. It ships <strong>no</strong> third-party analytics, ad pixels, or
+            tracking cookies.
+          </li>
+        </ul>
+
+        <h2>3. Permissions the Shortcut requests</h2>
+        <p>On first run, Apple Shortcuts asks for three permissions:</p>
+        <ul>
+          <li>
+            <strong><code>raw.githubusercontent.com</code></strong> — downloads the public
+            <code>rules.txt</code> file when the local cache is missing or older than 24 hours. No
+            URLs you clean or personal identifiers are included in that request.
+          </li>
+          <li>
+            <strong>iCloud Drive (<code>Shortcuts/CopyCleanURL/</code>)</strong> — reads and writes
+            the cached <code>rules.txt</code> so everyday runs work without network access.
+          </li>
+          <li>
+            <strong>Clipboard</strong> — reads a copied URL when run without Share Sheet input, and
+            copies the cleaned URL back to your clipboard.
+          </li>
+        </ul>
+
+        <h2>4. Network activity</h2>
+        <p>
+          When refreshing <code>rules.txt</code>, your device connects directly to GitHub
+          (<code>raw.githubusercontent.com</code>). GitHub may process standard HTTP request
+          metadata (such as IP address and user agent) under GitHub’s own privacy policy. CleanLink
+          receives no logs of those requests.
+        </p>
+
+        <h2>5. This website</h2>
+        <p>
+          The Site is static (hosted via GitHub Pages). The interactive URL preview runs entirely in
+          your browser and does not transmit URLs you paste to any server.
+        </p>
+        <ul>
+          <li>This Site has no forms that collect personal information.</li>
+          <li>This Site ships no third-party analytics, ad pixels, or tracking cookies.</li>
+          <li>
+            Hosting infrastructure (GitHub Pages, CDN, or DNS) may log standard request metadata
+            (IP address, user agent, requested path) under their own policies.
+          </li>
+        </ul>
+
+        <h2>6. Retention and deletion</h2>
+        <p>
+          CleanLink keeps no server-side user data. To remove all local data, delete the
+          <strong>Copy &amp; Clean URL</strong> shortcut in Apple Shortcuts and remove
+          <code>iCloud Drive/Shortcuts/CopyCleanURL/rules.txt</code>.
+        </p>
+
+        <h2>7. Open source</h2>
+        <p>
+          Full source code (written in Cherri) and rules are public at
+          <a href="https://github.com/mariodian/cleanlink" target="_blank" rel="noopener noreferrer"
+            >github.com/mariodian/cleanlink</a
+          >. You can also inspect every action directly inside the Apple Shortcuts app.
+        </p>
+
+        <h2>8. Changes to this policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. When we do, the “Last updated” date
+          at the top changes.
+        </p>
+
+        <h2>9. Contact</h2>
+        <p>
+          Privacy questions and reports:
+          <a href="https://github.com/mariodian/cleanlink/issues" target="_blank" rel="noopener noreferrer"
+            >GitHub Issues</a
+          ><br />
+          On X:
+          <a href="https://x.com/mariodian" target="_blank" rel="noopener noreferrer">@mariodian</a>
+        </p>
+
+        <div class="legal-note">
+          This policy supports transparency for a local-first open-source shortcut. It is not legal
+          advice.
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <img class="brand-mark" src="assets/icon-256.png" width="34" height="34" alt="" />
+              CleanLink
+            </a>
+            <p>
+              Strip tracking junk from links on iPhone, iPad, and Mac. Part of
+              <a href="../">Mario Dian Apps</a>.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="index.html#try">Try it</a></li>
+              <li><a href="index.html#features">Features</a></li>
+              <li><a href="index.html#how-it-works">How it works</a></li>
+              <li><a href="index.html#install">Install</a></li>
+              <li>
+                <a href="https://github.com/mariodian/cleanlink" target="_blank" rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms of Service</a></li>
+              <li>
+                <a
+                  href="https://github.com/mariodian/cleanlink/blob/main/LICENSE"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >MIT License</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> Mario Dian.</span>
+          <span>
+            <a href="../">All apps</a> ·
+            <a href="https://x.com/mariodian" target="_blank" rel="noopener noreferrer">@mariodian</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
